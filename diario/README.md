@@ -2,6 +2,7 @@
 
 # Resúmenes diarios
 
+- [9 de diciembre de 2026](2026/12/2026-12-09.md): 15 noticias
 - [8 de diciembre de 2026](2026/12/2026-12-08.md): 16 noticias
 - [7 de diciembre de 2026](2026/12/2026-12-07.md): 16 noticias
 - [6 de diciembre de 2026](2026/12/2026-12-06.md): 15 noticias
