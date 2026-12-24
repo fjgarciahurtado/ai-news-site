@@ -2,6 +2,7 @@
 
 # Resúmenes diarios
 
+- [24 de diciembre de 2026](2026/12/2026-12-24.md): 14 noticias
 - [23 de diciembre de 2026](2026/12/2026-12-23.md): 15 noticias
 - [22 de diciembre de 2026](2026/12/2026-12-22.md): 16 noticias
 - [21 de diciembre de 2026](2026/12/2026-12-21.md): 16 noticias
